@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.1493",
+          "buildVersion": "1493",
+          "date": "2026-11-28T18:30:16Z",
+          "localizedDescription": "Refine: Shapes' closed figures may be as small as 1.5 canvas units, so an oval can be a dot",
+          "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1493/PaintByNumber.ipa",
+          "size": 69494944,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.1491",
           "buildVersion": "1491",
           "date": "2026-11-28T11:29:19Z",
@@ -51,22 +60,13 @@
           "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1479/PaintByNumber.ipa",
           "size": 69495345,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.1476",
-          "buildVersion": "1476",
-          "date": "2026-11-27T08:23:34Z",
-          "localizedDescription": "Merge: keep ✎ Change's unsaved edits on disk; a diary of saves in feedback",
-          "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1476/PaintByNumber.ipa",
-          "size": 69486222,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.1491",
-      "versionDate": "2026-11-28T11:29:19Z",
-      "versionDescription": "Merge remote-tracking branch 'origin/main' into claude/project-thread-hj19xi",
-      "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1491/PaintByNumber.ipa",
-      "size": 69495344,
+      "version": "1.0.1493",
+      "versionDate": "2026-11-28T18:30:16Z",
+      "versionDescription": "Refine: Shapes' closed figures may be as small as 1.5 canvas units, so an oval can be a dot",
+      "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1493/PaintByNumber.ipa",
+      "size": 69494944,
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
