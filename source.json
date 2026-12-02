@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.1506",
+          "buildVersion": "1506",
+          "date": "2026-12-02T20:18:17Z",
+          "localizedDescription": "Merge Refine at 3,000 lines: pen lines and take-backs stay quick",
+          "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1506/PaintByNumber.ipa",
+          "size": 69559692,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.1503",
           "buildVersion": "1503",
           "date": "2026-12-02T13:40:35Z",
@@ -51,22 +60,13 @@
           "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1491/PaintByNumber.ipa",
           "size": 69495344,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.1489",
-          "buildVersion": "1489",
-          "date": "2026-11-28T07:18:55Z",
-          "localizedDescription": "Merge: Refine's held undo takes only one hand's fingertips; undo's triggers in the diary",
-          "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1489/PaintByNumber.ipa",
-          "size": 69495072,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.1503",
-      "versionDate": "2026-12-02T13:40:35Z",
-      "versionDescription": "Merge Refine second pass: an independent re-audit's fixes",
-      "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1503/PaintByNumber.ipa",
-      "size": 69555467,
+      "version": "1.0.1506",
+      "versionDate": "2026-12-02T20:18:17Z",
+      "versionDescription": "Merge Refine at 3,000 lines: pen lines and take-backs stay quick",
+      "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1506/PaintByNumber.ipa",
+      "size": 69559692,
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
