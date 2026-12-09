@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.1519",
+          "buildVersion": "1519",
+          "date": "2026-12-09T08:47:37Z",
+          "localizedDescription": "Merge Refine editor 11: a line's work stays near it, for pages built from scratch",
+          "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1519/PaintByNumber.ipa",
+          "size": 69605974,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.1514",
           "buildVersion": "1514",
           "date": "2026-12-03T21:50:07Z",
@@ -51,22 +60,13 @@
           "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1503/PaintByNumber.ipa",
           "size": 69555467,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.1501",
-          "buildVersion": "1501",
-          "date": "2026-12-02T10:09:51Z",
-          "localizedDescription": "Merge Refine at scale: the audit's fixes for a painter tracing thousands of lines",
-          "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1501/PaintByNumber.ipa",
-          "size": 69554801,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.1514",
-      "versionDate": "2026-12-03T21:50:07Z",
-      "versionDescription": "Merge Refine's editor: a line costs a third at 3,000 lines, output byte for byte the same",
-      "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1514/PaintByNumber.ipa",
-      "size": 69565629,
+      "version": "1.0.1519",
+      "versionDate": "2026-12-09T08:47:37Z",
+      "versionDescription": "Merge Refine editor 11: a line's work stays near it, for pages built from scratch",
+      "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1519/PaintByNumber.ipa",
+      "size": 69605974,
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
