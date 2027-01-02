@@ -17,6 +17,15 @@
       "category": "entertainment",
       "versions": [
         {
+          "version": "1.0.1569",
+          "buildVersion": "1569",
+          "date": "2027-01-02T08:23:24Z",
+          "localizedDescription": "Merge the Dec 29 and Dec 30 steam-press fixes (claude/project-thread-33ujq6 @8116a3b) onto main, now that its simulators boot after the build",
+          "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1569/PaintByNumber.ipa",
+          "size": 69650596,
+          "minOSVersion": "26.0"
+        },
+        {
           "version": "1.0.1564",
           "buildVersion": "1564",
           "date": "2027-01-01T16:21:04Z",
@@ -51,22 +60,13 @@
           "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1514/PaintByNumber.ipa",
           "size": 69565629,
           "minOSVersion": "26.0"
-        },
-        {
-          "version": "1.0.1508",
-          "buildVersion": "1508",
-          "date": "2026-12-03T07:21:57Z",
-          "localizedDescription": "Refine keeps 3,000 edits a painting, up from 2,000",
-          "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1508/PaintByNumber.ipa",
-          "size": 69559693,
-          "minOSVersion": "26.0"
         }
       ],
-      "version": "1.0.1564",
-      "versionDate": "2027-01-01T16:21:04Z",
-      "versionDescription": "1.7: the Museum in the release, anonymous usage counts, Zen Mode's daily moods (painting-company rows 369, 400, 394)",
-      "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1564/PaintByNumber.ipa",
-      "size": 69648908,
+      "version": "1.0.1569",
+      "versionDate": "2027-01-02T08:23:24Z",
+      "versionDescription": "Merge the Dec 29 and Dec 30 steam-press fixes (claude/project-thread-33ujq6 @8116a3b) onto main, now that its simulators boot after the build",
+      "downloadURL": "https://github.com/pbordjadze/paint-by-number/releases/download/build-1569/PaintByNumber.ipa",
+      "size": 69650596,
       "appPermissions": {
         "entitlements": [
           "com.apple.security.application-groups"
